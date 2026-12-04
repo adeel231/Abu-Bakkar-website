@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, GraduationCap, type LucideIcon } from "lucide-react";
+import { ArrowRight, BookOpen, GraduationCap, Home, type LucideIcon } from "lucide-react";
 import ServiceShell from "@/components/ServiceShell";
 
 export const metadata = {
   title: "Our Services — Abu Bakkar Academy",
   alternates: { canonical: "/services" },
-  description: "Online Quran classes and online academic tutoring for Grades 1 to 10 at Abu Bakkar Academy.",
+  description: "Online Quran classes, online academic tutoring for Grades 1 to 10, and O Level and A Level home tutoring at Abu Bakkar Academy.",
 };
 
 const SERVICES: [string, LucideIcon, string, string, string[]][] = [
@@ -13,6 +13,8 @@ const SERVICES: [string, LucideIcon, string, string, string[]][] = [
     ["Noorani Qaida", "Nazra", "Tajweed", "Hifz"]],
   ["/services/academic-tutoring", GraduationCap, "Academic Tutoring", "Live online tuition for school subjects from Grade 1 to Grade 10.",
     ["Mathematics", "English", "Urdu", "Science", "Islamiyat", "Computer Science"]],
+  ["/services/home-tutoring", Home, "O & A Level Home Tutoring", "A qualified tutor comes to your home for one-to-one Cambridge exam preparation.",
+    ["O Level", "A Level", "Mathematics", "Physics", "Chemistry", "Economics"]],
 ];
 
 export default function ServicesPage() {
@@ -21,7 +23,7 @@ export default function ServicesPage() {
       <section className="bg-white text-navy">
         <div className="section">
           <h1 className="h2 text-center">Our Services</h1>
-          <div className="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-2">
+          <div className="mx-auto mt-10 grid max-w-6xl gap-6 md:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map(([href, Icon, title, about, tags]) => (
               <Link key={href} href={href}
                 className="group flex flex-col items-center rounded-3xl text-center border border-[#e3d8bc] bg-white p-6 shadow-[0_2px_10px_rgba(80,60,10,0.08)] transition hover:-translate-y-0.5 hover:border-emerald hover:shadow-lg md:p-8">

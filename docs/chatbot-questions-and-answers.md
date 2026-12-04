@@ -73,7 +73,7 @@ Also asked as: "kya aap registered hain" · "is it authorized"
 **Answer:** Our team will confirm this on WhatsApp 03335767202. ⚠️ Your answer: ______
 
 **Q11. Where are you located? Is it online only?**
-**Answer:** All our classes are live and online so your child can join from home. ✅ (Office address: ⚠️ Your answer: ______)
+**Answer:** Character Grooming and Academic Tuition and Quran classes are live and online so your child can join from home. We also offer O Level and A Level home tutoring where a tutor comes to your home in selected areas. ✅ (Office address: ⚠️ Your answer: ______)
 
 ---
 
@@ -206,7 +206,7 @@ Also asked as: "advance payment discount"
 
 **Q45. Do you have private one-on-one classes?**
 Also asked as: "alag se private class" · "individual teacher"
-**Answer:** We do not offer private one-on-one classes. Our Character Grooming classes are live Online Group classes where your child learns with children of a similar age. ✅ (confirmed by the owner)
+**Answer:** Character Grooming is not offered one-on-one. It is live Online Group classes where your child learns with children of a similar age. One-to-one lessons are available for Online Quran Classes and for O Level and A Level home tutoring. ✅ (confirmed by the owner)
 
 **Q46. Is there any admission or registration fee?**
 **Answer:** The total you see on the review page before you pay is the full amount for your chosen plan. ✅
@@ -469,6 +469,21 @@ Also asked as: "quran classes" · "quran teacher online" · "noorani qaida"
 
 **Q116. Can I enroll my child in Quran classes on the Pakistan enrollment form?**
 **Answer:** No. The Quran classes have their own booking form at abubakkaracademy.com/quran/book-trial. The Pakistan enrollment form is for Character Grooming and Academic Tuition. ✅
+
+---
+
+## 17. O Level and A Level Home Tutoring
+
+**Q117. Do you offer home tuition? Can a tutor come to our home?**
+Also asked as: "home tutor" · "ghar pe teacher" · "home tuition" · "O level tutor" · "A level tutor"
+**Answer:** Yes. We offer O Level and A Level home tutoring where a tutor comes to your home for one-to-one Cambridge exam preparation, in selected areas. Message us on WhatsApp 03335767202 with your city and area and the subjects and we will confirm a tutor near you. Details: abubakkaracademy.com/services/home-tutoring ✅
+
+**Q118. Which subjects do you teach for O Level and A Level?**
+**Answer:** O Level: Mathematics and Physics and Chemistry and Biology and English and Urdu and Islamiyat and Pakistan Studies and Computer Science and Economics and Business Studies and Accounting. A Level: Mathematics and Physics and Chemistry and Biology and Computer Science and Economics and Business and Accounting. Other subjects on request, subject to tutor availability. ✅
+
+**Q119. How much does home tutoring cost? Which cities?**
+Also asked as: "home tuition fee" · "kis city mein" · "Lahore mein tutor"
+**Answer:** There is no fixed fee. It depends on the level and subjects and days per week and your location. Please message our team on WhatsApp 03335767202 with your city and area and they will confirm whether a tutor is available near you and the monthly fee before you start. A demo class comes first. ✅
 
 ---
 

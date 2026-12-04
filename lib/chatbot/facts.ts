@@ -55,6 +55,8 @@ export function buildLiveFacts(c: Catalog, s: Record<string, string>): LiveFacts
     if (t) lines.push(`ACADEMIC TUITION (separate service): ${rs(t.price_pkr)} per month${t.sessions ? ` with ${t.sessions} live online group sessions` : ""}. The parent chooses All subjects or Compulsory subjects and the price is the same.`);
   }
 
+  lines.push("O LEVEL AND A LEVEL HOME TUTORING (separate service in Pakistan): a tutor comes to the student's home for one-to-one Cambridge O Level and A Level lessons. O Level subjects: Mathematics, Physics, Chemistry, Biology, English, Urdu, Islamiyat, Pakistan Studies, Computer Science, Economics, Business Studies, Accounting. A Level subjects: Mathematics, Physics, Chemistry, Biology, Computer Science, Economics, Business, Accounting. Available in selected areas only. There is NO fixed price: the fee depends on level, subjects, days per week and location, and the team confirms the tutor, area and monthly fee on WhatsApp before starting. A demo class comes first. Details: https://www.abubakkaracademy.com/services/home-tutoring . Never promise a city, area, price or tutor name.");
+
   lines.push("");
   lines.push("ONLINE QURAN CLASSES (international service for the UK and USA, separate from the Pakistan programs). Live one-to-one lessons: Noorani Qaida and Nazra and Tajweed" + (HIFZ_LIVE ? " and Hifz." : ". Hifz depends on specialist teacher availability."));
   lines.push("Free first assessment of 20 to 30 minutes with no card. Teachers teach online from Pakistan. Male and female teachers subject to availability. 10% off each extra sibling. No registration fee. Booking page: https://www.abubakkaracademy.com/quran/book-trial and details: https://www.abubakkaracademy.com/quran");
